@@ -79,10 +79,9 @@
 
 ---
 
-## 📝 我的博客 | Blog
+## ✍️ 我想写的内容 | What I Write About
 
-<!-- 把下面的 YOUR_BLOG_URL 替换成你的个人博客地址（如 GitHub Pages / 掘金 / CSDN 等） -->
-📖 我会在博客里持续分享**嵌入式与边缘 AI** 的实战内容，主题包括：
+📖 关注**嵌入式与边缘 AI** 的实战方向，未来计划分享的主题：
 
 - 🔧 **STM32 + Cube.AI 实战**：把训练好的模型部署到单片机上
 - 🤖 **边缘智能**：K230 / TinyML 的模型量化与端侧推理
@@ -90,13 +89,7 @@
 - 🧭 **传感器融合**：MPU6050、高度计等多源数据处理
 - 🐞 **踩坑记录**：开发中真实遇到的问题与解决办法
 
-> 🔗 博客地址：[YOUR_BLOG_URL](https://YOUR_BLOG_URL)
-
-<!-- 如有 RSS / 近期文章，可在此手动维护或借助 GitHub Action 自动更新 -->
-**近期文章（示例，待补充）**
-- [在 STM32F407 上用 Cube.AI 跑通手写数字识别](https://YOUR_BLOG_URL)
-- [K230 边缘 AI 入门：从环境搭建到模型部署](https://YOUR_BLOG_URL)
-- [MPU6050 六轴传感器数据融合实践](https://YOUR_BLOG_URL)
+> 💡 暂未搭建独立博客，相关内容将优先发布在 GitHub 仓库的 Wiki / README 与 Issues 讨论中。
 
 ---
 
@@ -121,8 +114,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GLUT16419)
-<!-- 取消注释并替换为你的社交账号 -->
-<!-- [![Blog](https://img.shields.io/badge/-Blog-FF4785?style=for-the-badge&logo=react&logoColor=white)](https://YOUR_BLOG_URL) -->
+<!-- 有社交账号时取消注释替换即可 -->
 <!-- [![掘金](https://img.shields.io/badge/-掘金-007FFF?style=for-the-badge&logoColor=white)](https://juejin.cn/user/你的ID) -->
 <!-- [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:你的邮箱) -->
 
